@@ -1,6 +1,7 @@
 body {
   background-color: #fff;
   font-family: "Roboto", sans-serif;
+  color: #434455;
 }
 
 .logo {
@@ -11,4 +12,17 @@ body {
   letter-spacing: 0.03em;
   text-transform: uppercase;
   text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11111;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #2e2f42;
 }

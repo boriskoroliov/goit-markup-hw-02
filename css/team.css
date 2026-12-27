@@ -23,3 +23,7 @@
   text-align: center;
   color: #434455;
 }
+
+.team-list {
+  list-style: none;
+}

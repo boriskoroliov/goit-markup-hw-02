@@ -7,6 +7,15 @@
   text-decoration: none;
 }
 
+.logo {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33333;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
 
 .web-logo {
   color: #4d5ae5;
@@ -18,15 +27,18 @@
 }
 
 .address a {
+  font-weight: 400;
   font-style: normal;
   color: #434455;
 }
 
-.header a:hover,
-.header a:focus {
+.nav.current {
   color: #4d5ae5;
 }
 
-.nav.current {
-  color: #4d5ae5;
+.nav:hover,
+.nav:focus,
+.address a:hover,
+.address a:focus {
+  color: #404bbf;
 }
