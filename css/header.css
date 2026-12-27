@@ -1,0 +1,32 @@
+.nav,
+.address a {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+
+.web-logo {
+  color: #4d5ae5;
+}
+
+.studio-logo,
+.nav {
+  color: #2e2f42;
+}
+
+.address a {
+  font-style: normal;
+  color: #434455;
+}
+
+.header a:hover,
+.header a:focus {
+  color: #4d5ae5;
+}
+
+.nav.current {
+  color: #4d5ae5;
+}
